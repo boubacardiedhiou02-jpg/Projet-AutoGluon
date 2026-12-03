@@ -166,6 +166,6 @@ Ce travail constitue une première étape dans la réalisation d'un système de 
 
 **Outils :** Python | AutoGluon | Machine Learning | VS Code | Jupyter Notebook
 
-**Auteur :** Votre nom
+**Auteur :** Boubacar DIEDHIOU
 
 **Projet :** Classification avec AutoGluon
